@@ -15,7 +15,7 @@ namespace DatabaseSeeder
             var worksheet = workbook.Worksheet("Customer");
             var row = worksheet.RangeUsed().RowsUsed().Skip(1);
             var customer = new List<Customer>();
-            foreach (var item in row)
+            foreach(var item in row)
             {
                 customer.Add(new Customer
                 {
@@ -26,7 +26,7 @@ namespace DatabaseSeeder
             var context = new AppDbContext();
             if (!context.customers.Any())
             {
-                context.AddRange(customer);
+                context.customers.AddRange(customer);
                 context.SaveChanges();
             }
         }

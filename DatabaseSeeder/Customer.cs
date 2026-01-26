@@ -1,5 +1,4 @@
-﻿using Microsoft.Identity.Client;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
@@ -12,8 +11,7 @@ namespace DatabaseSeeder
     public class Customer
     {
         public int Id { get; set; }
-        public string name { get; set;}
-        public string email { get; set;}
-
+        public string name { get; set; }
+        public string email { get; set; }
     }
 }
